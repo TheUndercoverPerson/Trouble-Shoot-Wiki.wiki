@@ -1,4 +1,4 @@
-Welcome to the Trouble-Shoot-Wiki wiki!
+Welcome to the Trouble-Shoot-Wiki!
 Section 1
 If You Are Getting This Warning
 
