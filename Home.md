@@ -1,4 +1,4 @@
-Welcome to the Trouble-Shoot-Wiki!
+Welcome to the Trouble-Shoot Wiki!
 Section 1
 If You Are Getting This Warning
 
@@ -11,4 +11,4 @@ Right Now There Is Only One Solution Delete The Extension and Re-Download It Or 
 
 ## UPDATE
 New Solution
-Click The Refresh SWF button ( The Circle Arrow Button In The Top Right Of The Page) A Then Close The Tab And Reopen The Game. (Sometimes You Have To Refresh The Embeded Game) Sometimes Under Certain circumstances it will not work
+Backspace one of the letters in the Web URL bar Then Put That Letter Back Then Refresh the SWF The circle with arrows in the top right corner then close the tab and open the game back up. If it doesn't work please email me at mngames43011@gmail.com So we can fix your problem.
